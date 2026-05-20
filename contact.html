@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MY PORTFOLIO</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Get In Touch</h1>
+        <p>Let's discuss your project</p>
+    </section>
+
+    <section class="content">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have a project in mind? I'd love to hear from you. Feel free to reach out!</p>
+                    
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:tahiiraa786@gmail.com">tahiiraa786@gmail.com</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📱 Phone</h3>
+                        <p><a href="tel:+92 3098339520">+92 3098339520 </a></p>
+                       
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>Pakistan</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>🌐 Social</h3>
+                        <p>
+                            <a href="#">LinkedIn</a> | 
+                            <a href="#">GitHub</a> | 
+                            <a href="#">Twitter</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Send us a Message</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Project Type *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a project type</option>
+                                <option value="website">Website Development</option>
+                                <option value="web-app">Web Application</option>
+                                <option value="react">React.js Project</option>
+                                <option value="java">Java Backend</option>
+                                <option value="freelance">Freelance Work</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Tell me about your project *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+            <p>Email: tahiiraa786@gmail.com | Phone: +92 3098339520</p>
+        </div>
+    </footer>
+</body>
+</html>
